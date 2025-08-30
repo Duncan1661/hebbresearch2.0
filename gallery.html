@@ -271,6 +271,14 @@
            data-bs-toggle="modal" data-bs-target="#modalKettle">
       <div class="caption">Kettle Otto Wolf Resistor</div>
     </div>
+
+    <!-- foot candle meter -->
+
+       <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+      <img src="Van Sicklen Tachometer/IMG_1223.JPG" class="gallery-img w-100" alt="Amplifier Type 514A"
+           data-bs-toggle="modal" data-bs-target="#modalTacho">
+      <div class="caption">Van Sicklen Tachometer</div>
+    </div>
     
   </div>
 </div>
@@ -280,8 +288,6 @@
 
 
 
-
-<!-- Modal for Variable Inductor -->
 <div class="modal fade" id="modalInductor" tabindex="-1" aria-labelledby="modalInductorLabel" aria-hidden="true">
   <div class="modal-dialog modal-xl modal-dialog-centered">
     <div class="modal-content bg-dark text-white">
@@ -1261,6 +1267,57 @@
     </div>
   </div>
 </div>
+
+
+<!-- modal for tachometer-->
+
+ <div class="modal fade" id="modalTacho" tabindex="-1" aria-labelledby="modalTachoLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-content bg-dark text-white">
+      <div class="modal-header border-0">
+        <h5 class="modal-title" id="modalTachoLabel">Van Sicklen Chronometric Tachometer made by the Van Sicklen Company/ Elgin Company of Illinois
+</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <!-- Large Image Display -->
+        <div class="text-center mb-4">
+          <img id="mainTachoImage" src="Van Sicklen Tachometer/IMG_1223.JPG" class="img-fluid w-100" alt="Main View">
+        </div>
+
+        <!-- Thumbnail Preview Row -->
+        <div class="row g-2">
+          <div class="col-3">
+            <img src="Van Sicklen Tachometer/IMG_1223.JPG" class="img-fluid modal-img-preview active"
+                 alt="Top View" onclick="setMainImage(this, 'mainTachoImage')">
+          </div>
+          <div class="col-3">
+            <img src="Van Sicklen Tachometer/IMG_1225.JPG" class="img-fluid modal-img-preview"
+                 alt="Side View" onclick="setMainImage(this, 'mainTachoImage')">
+          </div>
+          <div class="col-3">
+            <img src="Van Sicklen Tachometer/IMG_1226.JPG" class="img-fluid modal-img-preview"
+                 alt="Wiring" onclick="setMainImage(this, 'mainTachoImage')">
+          </div>
+
+                    <div class="col-3">
+            <img src="Van Sicklen Tachometer/IMG_1227.JPG" class="img-fluid modal-img-preview"
+                 alt="Wiring" onclick="setMainImage(this, 'mainTachoImage')">
+          </div>
+
+
+
+                    
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
 
 
 
